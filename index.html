@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Kamgarhit (कामगारहित)</title>
+  <meta name="description" content="Official Privacy Policy for the Kamgarhit (कामगारहित) Android application connecting workers and employers/contractors across Maharashtra." />
+  <meta property="og:title" content="Privacy Policy — Kamgarhit (कामगारहित)" />
+  <meta property="og:description" content="Privacy Policy, data practices, permissions, and contact information for Kamgarhit Android app." />
+  <meta property="og:type" content="website" />
+  <style>
+    :root {
+      --blue: #0D47A1;
+      --blue-mid: #1565C0;
+      --blue-light: #E8F0FE;
+      --green: #1E8E3E;
+      --green-dark: #137333;
+      --green-light: #E6F4EA;
+      --orange: #F57C00;
+      --orange-light: #FFF3E0;
+      --red: #D32F2F;
+      --surface: #F4F6FA;
+      --card: #FFFFFF;
+      --border: #DCE3EE;
+      --text: #1A2233;
+      --muted: #5A6577;
+      --radius: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", "Noto Sans", Arial, sans-serif;
+      background: var(--surface);
+      color: var(--text);
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Top Header Banner */
+    .hero {
+      background: linear-gradient(135deg, #0A367A 0%, #0D47A1 55%, #1565C0 100%);
+      color: #FFFFFF;
+      padding: 36px 20px 32px;
+      border-bottom: 4px solid var(--orange);
+    }
+
+    .hero-inner {
+      max-width: 920px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .brand-badge {
+      width: 68px;
+      height: 68px;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1.5px solid rgba(255, 255, 255, 0.28);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+    }
+
+    .brand-title h1 {
+      margin: 0;
+      font-size: 1.75rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    .brand-title p {
+      margin: 4px 0 0;
+      font-size: 0.95rem;
+      color: rgba(255, 255, 255, 0.88);
+    }
+
+    .lang-switcher {
+      display: inline-flex;
+      background: rgba(255, 255, 255, 0.15);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-radius: 999px;
+      padding: 4px;
+      gap: 4px;
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: #FFFFFF;
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.18s ease, color 0.18s ease;
+    }
+
+    .lang-btn.active {
+      background: #FFFFFF;
+      color: var(--blue);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 920px;
+      margin: 24px auto 48px;
+      padding: 0 16px;
+    }
+
+    .meta-bar {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 20px;
+      margin-bottom: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 24px;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 2px 8px rgba(13, 71, 161, 0.04);
+    }
+
+    .meta-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+
+    .pill-blue {
+      background: var(--blue-light);
+      color: var(--blue);
+    }
+
+    .pill-green {
+      background: var(--green-light);
+      color: var(--green-dark);
+    }
+
+    .pill-orange {
+      background: var(--orange-light);
+      color: #B45309;
+    }
+
+    .toc {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 20px;
+      margin-bottom: 20px;
+    }
+
+    .toc-title {
+      margin: 0 0 10px;
+      font-size: 0.92rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+
+    .toc-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .toc-links a {
+      text-decoration: none;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--blue);
+      background: var(--blue-light);
+      padding: 6px 12px;
+      border-radius: 10px;
+      transition: background 0.15s ease;
+    }
+
+    .toc-links a:hover {
+      background: #D2E3FC;
+    }
+
+    /* Section Cards */
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      margin-bottom: 18px;
+      box-shadow: 0 2px 10px rgba(26, 34, 51, 0.03);
+    }
+
+    .card h2 {
+      margin: 0 0 12px;
+      font-size: 1.24rem;
+      font-weight: 800;
+      color: var(--blue);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--blue-light);
+      color: var(--blue);
+      font-size: 0.9rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .card h3 {
+      margin: 18px 0 8px;
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    ul {
+      margin: 0 0 12px;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 7px;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 1px 6px;
+      border-radius: 6px;
+      color: #0F172A;
+    }
+
+    .highlight-box {
+      background: var(--green-light);
+      border: 1px solid #B7E1C4;
+      border-left: 4px solid var(--green);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 14px 0;
+      color: #0F3E1D;
+    }
+
+    .info-box {
+      background: var(--blue-light);
+      border: 1px solid #C5D9FA;
+      border-left: 4px solid var(--blue);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 14px 0;
+      color: #102A5C;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin: 12px 0;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      text-align: left;
+    }
+
+    th {
+      background: var(--surface);
+      color: var(--text);
+      font-weight: 700;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .contact-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+
+    .contact-label {
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .contact-val {
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--text);
+      word-break: break-word;
+    }
+
+    .contact-val a {
+      color: var(--blue);
+      text-decoration: none;
+    }
+
+    .contact-val a:hover {
+      text-decoration: underline;
+    }
+
+    .hidden-lang {
+      display: none;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.86rem;
+      margin-top: 28px;
+      padding: 16px 8px;
+    }
+
+    @media (max-width: 600px) {
+      .hero {
+        padding: 26px 16px 24px;
+      }
+      .brand-title h1 {
+        font-size: 1.42rem;
+      }
+      .card {
+        padding: 18px 16px;
+      }
+    }
+
+    @media print {
+      body {
+        background: #FFFFFF;
+      }
+      .lang-switcher, .toc {
+        display: none;
+      }
+      .card {
+        box-shadow: none;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="brand-row">
+        <div class="brand-badge" aria-hidden="true">
+          <svg width="46" height="46" viewBox="0 0 108 108" xmlns="http://www.w3.org/2000/svg">
+            <path fill="#FFC107" d="M36,48 C36,34 44,26 54,26 C64,26 72,34 72,48 Z" />
+            <path fill="#FFA000" d="M32,48 L76,48 C77,51 74,52 70,52 L38,52 C34,52 31,51 32,48 Z" />
+            <path fill="#FFE082" d="M51,27 L57,27 L56,47 L52,47 Z" />
+            <path fill="#F57C00" d="M24,56 C24,47 29,42 36,42 L36,56 Z" />
+            <path fill="#42A5F5" d="M84,56 C84,47 79,42 72,42 L72,56 Z" />
+            <path fill="#FFFFFF" d="M28,76 C28,64 40,58 54,58 C68,58 80,64 80,76 L72,76 C72,68 64,64 54,64 C44,64 36,68 36,76 Z" />
+            <path fill="#2E7D32" d="M34,79 L74,79 C76,79 76,84 74,84 L34,84 C32,84 32,79 34,79 Z" />
+          </svg>
+        </div>
+        <div class="brand-title">
+          <h1>Kamgarhit (कामगारहित) — Privacy Policy</h1>
+          <p>Maharashtra Workers &amp; Contractors Connection Platform (<code>com.kamgarhit.app</code>)</p>
+        </div>
+      </div>
+
+      <div class="lang-switcher" role="group" aria-label="Language selector">
+        <button type="button" class="lang-btn active" id="btn-en" onclick="setLang('en')">English</button>
+        <button type="button" class="lang-btn" id="btn-mr" onclick="setLang('mr')">मराठी</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ==================== ENGLISH VERSION ==================== -->
+    <div id="content-en">
+      <div class="meta-bar">
+        <div class="meta-pills">
+          <span class="pill pill-blue">App: Kamgarhit (कामगारहित)</span>
+          <span class="pill pill-green">Effective Date: December 18, 2026</span>
+          <span class="pill pill-orange">Last Updated: December 18, 2026</span>
+        </div>
+        <div style="font-size:0.86rem; color: var(--muted); font-weight:600;">
+          Package ID: <code>com.kamgarhit.app</code>
+        </div>
+      </div>
+
+      <nav class="toc" aria-label="Table of Contents">
+        <div class="toc-title">Quick Navigation</div>
+        <div class="toc-links">
+          <a href="#en-overview">Overview</a>
+          <a href="#en-collect">Information We Collect</a>
+          <a href="#en-permissions">Permissions</a>
+          <a href="#en-usage">How We Use Data</a>
+          <a href="#en-sharing">Sharing &amp; Privacy Controls</a>
+          <a href="#en-thirdparty">Third-Party Services</a>
+          <a href="#en-security">Security &amp; Retention</a>
+          <a href="#account-deletion">Account Deletion</a>
+          <a href="#en-contact">Contact Info</a>
+        </div>
+      </nav>
+
+      <section class="card" id="en-overview">
+        <h2><span class="section-num">1</span> Overview &amp; Scope</h2>
+        <p>
+          Welcome to <strong>Kamgarhit (कामगारहित)</strong>. Kamgarhit is a mobile application built to connect Workers (कामगार) and Employers / Contractors / Mistris (मालक / मिस्त्री / कंत्राटदार) across Maharashtra for work opportunities, skill discovery, job postings, and team coordination.
+        </p>
+        <p>
+          This Privacy Policy explains what information the Kamgarhit Android application (<code>com.kamgarhit.app</code>) collects, how that information is used, stored, and protected, when it is shared with other members or service providers, and how you can control or delete your data. By registering for or using Kamgarhit, you agree to the practices described in this Privacy Policy.
+        </p>
+        <div class="highlight-box">
+          <strong>Privacy Commitment:</strong> Kamgarhit does <strong>not</strong> sell your personal data to third parties and does <strong>not</strong> display third-party advertising networks inside the app. Your mobile number is kept private from other members until you choose to accept a contact request.
+        </div>
+      </section>
+
+      <section class="card" id="en-collect">
+        <h2><span class="section-num">2</span> Information We Collect</h2>
+        <p>Depending on how you use Kamgarhit, we collect the following categories of information:</p>
+
+        <h3>A. Account &amp; Authentication Information</h3>
+        <ul>
+          <li><strong>Email &amp; Password / Google Sign-In:</strong> Email address, display name, unique authentication user ID (<code>uid</code>), verification status, and (if you sign in with Google) your Google account profile photo URL.</li>
+          <li><strong>Phone OTP Verification (where enabled):</strong> Mobile number submitted for authentication and device/app integrity tokens processed via Firebase Authentication and Google Play Integrity.</li>
+        </ul>
+
+        <h3>B. Profile &amp; Directory Details</h3>
+        <ul>
+          <li><strong>Identity &amp; Contact:</strong> Full name (or organization / contractor firm name), 10-digit mobile phone number, and your generated Kamgar ID.</li>
+          <li><strong>Work &amp; Location Details:</strong> Selected role (Worker or Employer/Contractor), work categories/trades, years of experience, Maharashtra district, city/taluka, local area/village/work-site address, and optional map coordinates (latitude and longitude).</li>
+          <li><strong>Optional Work Metadata:</strong> Organization or GST number (for employers/contractors), expected daily wage or budget, work requirements/skills description, and an optional profile photo or business logo selected via the Android Photo Picker.</li>
+        </ul>
+
+        <h3>C. Job Posts, Applications, Requests, Chat &amp; Team Connections</h3>
+        <ul>
+          <li><strong>Job &amp; Availability Posts:</strong> Job title, work category, location, number of workers needed, daily wage, duration, and work instructions published by members, along with job application records (applicant ID, name, and timestamp).</li>
+          <li><strong>Contact Requests &amp; In-App Chat:</strong> Sender and recipient profile identifiers, work category, optional contact note, request status (Pending / Accepted / Rejected), and chat messages exchanged between participants after a contact request is accepted.</li>
+          <li><strong>My Team Roster:</strong> Connected worker and employer names, Kamgar IDs, work type, location, and contact phone numbers after mutual connection acceptance.</li>
+        </ul>
+
+        <h3>D. Membership &amp; Payment Records</h3>
+        <ul>
+          <li>Annual membership registration or renewal records (Worker ₹50/year, Employer/Contractor ₹100/year), including transaction ID, amount, user role, selected payment method category (<code>UPI</code>, <code>QR</code>, or <code>CARD</code>), payment date/time label, and membership validity period.</li>
+          <li><strong>No Raw Card Storage:</strong> Kamgarhit does not store raw debit/credit card numbers, CVV codes, or net-banking passwords on our servers.</li>
+        </ul>
+
+        <h3>E. Location &amp; Technical Diagnostics</h3>
+        <ul>
+          <li><strong>Device Location (Optional):</strong> When you explicitly grant location permission and tap location detection on the map picker or search nearby members/jobs, we access your approximate or precise GPS coordinates to resolve your area/city/district and compute approximate distance.</li>
+          <li><strong>Diagnostics &amp; Usage Analytics:</strong> Basic app interaction events, crash/performance diagnostics, and network state checks (via Firebase Analytics and Play Integrity) to ensure stability and prevent automated abuse.</li>
+        </ul>
+      </section>
+
+      <section class="card" id="en-permissions">
+        <h2><span class="section-num">3</span> App Permissions Explained</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Permission / Feature</th>
+                <th>Purpose in Kamgarhit</th>
+                <th>Required?</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code></td>
+                <td>Connects the app securely (HTTPS) to Firebase Authentication, Cloud Firestore, and Google Maps, and checks connectivity.</td>
+                <td>Required for online features</td>
+              </tr>
+              <tr>
+                <td><code>ACCESS_FINE_LOCATION</code> &amp; <code>ACCESS_COARSE_LOCATION</code></td>
+                <td>Used only when you use the location picker or nearby search to detect your current position and estimate distance to workers or work sites. No background location tracking is performed.</td>
+                <td>Optional (you can enter address/district manually)</td>
+              </tr>
+              <tr>
+                <td>Android Photo Picker (<code>PickVisualMedia</code>)</td>
+                <td>Lets you pick a single profile photo or organization logo from your gallery without granting broad file/storage permissions.</td>
+                <td>Optional</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card" id="en-usage">
+        <h2><span class="section-num">4</span> How We Use Your Information</h2>
+        <ul>
+          <li><strong>Account Creation &amp; Verification:</strong> Authenticate users, verify email addresses or sign-ins, and maintain your active session and language preference (Marathi / English).</li>
+          <li><strong>Work Discovery &amp; Matching:</strong> Display your non-sensitive directory listing and work posts so workers and employers in Maharashtra can discover relevant work opportunities.</li>
+          <li><strong>Communication &amp; Coordination:</strong> Deliver contact requests, unlock direct calling and in-app chat once a request is accepted, and maintain your "My Team" list.</li>
+          <li><strong>Location &amp; Maps:</strong> Show work-site pins, resolve district/city/area names, calculate approximate distance, and allow opening directions in Google Maps.</li>
+          <li><strong>Membership Administration:</strong> Track membership validity (Active / Pending Payment / Expired), generate receipts, and process renewals.</li>
+          <li><strong>Safety &amp; Service Improvement:</strong> Protect against spam/unauthorized access, enforce security rules, resolve disputes, and respond to user support queries.</li>
+        </ul>
+      </section>
+
+      <section class="card" id="en-sharing">
+        <h2><span class="section-num">5</span> Data Sharing &amp; Privacy Controls</h2>
+        <p>Kamgarhit is designed with strict separation between your private account data and your public directory profile:</p>
+        <ul>
+          <li><strong>Private vs. Public Profile:</strong> Your email address, private account records, and payment receipts are stored in protected private records accessible only to your authenticated account. Only your non-sensitive directory fields (name/firm name, Kamgar ID, role, work skills, experience, area/city/district, optional wage/budget, work note, and public photo URL if applicable) are visible to other signed-in Kamgarhit users.</li>
+          <li><strong>Protected Mobile Phone Number:</strong> Your mobile phone number is <strong>not</strong> displayed in the public search directory. Your phone number is shared with another member only after the recipient accepts your contact request (or when a mutual team connection is confirmed).</li>
+          <li><strong>Private In-App Chat:</strong> Messages within a contact request can only be read and sent by the two participating members of an accepted request.</li>
+          <li><strong>No Sale or Rental of Data:</strong> We never sell, rent, or trade your personal information to marketers, brokers, or third parties.</li>
+          <li><strong>Legal Compliance:</strong> We may disclose data only when required by applicable Indian law, court order, or lawful regulatory/law-enforcement request, or to protect user safety and prevent fraud.</li>
+        </ul>
+      </section>
+
+      <section class="card" id="en-thirdparty">
+        <h2><span class="section-num">6</span> Third-Party Services &amp; SDKs</h2>
+        <p>Kamgarhit uses trusted Google and Firebase infrastructure services to operate securely. These providers process data strictly in accordance with their own privacy policies:</p>
+        <ul>
+          <li><strong>Google Firebase (Authentication, Cloud Firestore, Firebase Analytics):</strong> Handles user login, cloud database storage (hosted in the <code>asia-south1</code> region), and basic app analytics. (<a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy Policy</a>)</li>
+          <li><strong>Google Sign-In, Credential Manager &amp; Play Integrity:</strong> Enables one-tap Google account sign-in and protects authentication against abuse. (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>)</li>
+          <li><strong>Google Maps Platform &amp; Location Services:</strong> Displays interactive maps and resolves location coordinates/addresses. (<a href="https://policies.google.com/technologies/location-data" target="_blank" rel="noopener noreferrer">Google Location Terms</a>)</li>
+        </ul>
+      </section>
+
+      <section class="card" id="en-security">
+        <h2><span class="section-num">7</span> Data Security &amp; Retention</h2>
+        <ul>
+          <li><strong>Encrypted Transit:</strong> All network communication uses encrypted HTTPS connections (cleartext HTTP traffic is disabled in the app manifest).</li>
+          <li><strong>Access-Controlled Cloud Storage:</strong> Cloud Firestore Security Rules enforce strict owner-only access for private profiles and payment records, and participant-only access for contact requests, chats, and team rosters.</li>
+          <li><strong>On-Device Protection:</strong> Local preferences and cached session state are stored in private app storage, and Android automatic cloud backup (<code>allowBackup</code>) is disabled to prevent unintended exposure. Selected gallery photos are copied into internal app storage.</li>
+          <li><strong>Retention:</strong> We retain your profile and activity records for as long as your account is active or as needed to provide the service, maintain payment transaction history, and comply with legal obligations.</li>
+        </ul>
+      </section>
+
+      <section class="card" id="account-deletion">
+        <h2><span class="section-num">8</span> Your Rights &amp; Account / Data Deletion</h2>
+        <p>You remain in control of your personal information and can exercise the following rights at any time:</p>
+        <ul>
+          <li><strong>Edit or Hide Profile Information:</strong> Update your profile details anytime via <em>My Profile &rarr; Edit Profile</em>, or remove yourself from public search results using <em>Remove My Public Listing</em>.</li>
+          <li><strong>Delete Posts &amp; Connections:</strong> Permanently delete your published job/work posts or remove members from your team roster directly inside the app.</li>
+          <li><strong>Revoke Device Permissions:</strong> Disable location permission anytime from your Android device's <em>Settings &rarr; Apps &rarr; Kamgarhit &rarr; Permissions</em>.</li>
+          <li><strong>Request Full Account &amp; Data Deletion:</strong> To permanently delete your Kamgarhit account and associated personal data from Firebase Authentication and Cloud Firestore, email us at <a href="mailto:kamgarhit.1@gmail.com">kamgarhit.1@gmail.com</a> or call <a href="tel:+918390454454">8390454454</a> from your registered contact details with the subject <em>"Account Deletion Request — Kamgarhit"</em>. After identity verification, we will process your deletion request within <strong>15 to 30 days</strong> (retaining only records strictly required by applicable law).</li>
+        </ul>
+        <div class="info-box">
+          <strong>Children's Privacy:</strong> Kamgarhit is intended for working-age adults (<strong>18 years and older</strong>). We do not knowingly collect personal information from children under 18. If you believe a minor has registered, please contact us immediately so we can remove the account and data.
+        </div>
+      </section>
+
+      <section class="card" id="en-contact">
+        <h2><span class="section-num">9</span> Policy Updates &amp; Contact Information</h2>
+        <p>
+          We may update this Privacy Policy periodically to reflect improvements in the Kamgarhit app or legal requirements. Any changes will be published on this page with an updated "Last Updated" date.
+        </p>
+        <p>If you have any questions, privacy concerns, grievance complaints, or data deletion requests, please contact us:</p>
+
+        <div class="contact-grid">
+          <div class="contact-item">
+            <div class="contact-label">Email Address</div>
+            <div class="contact-val"><a href="mailto:kamgarhit.1@gmail.com">kamgarhit.1@gmail.com</a></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-label">Phone / Helpline</div>
+            <div class="contact-val"><a href="tel:+918390454454">8390454454</a></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-label">Registered Address</div>
+            <div class="contact-val">At Manoli post Arak TQ Mangrulpir Dist Washim</div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==================== MARATHI VERSION ==================== -->
+    <div id="content-mr" class="hidden-lang" lang="mr">
+      <div class="meta-bar">
+        <div class="meta-pills">
+          <span class="pill pill-blue">ॲप: कामगारहित (Kamgarhit)</span>
+          <span class="pill pill-green">लागू दिनांक: १८ डिसेंबर २०२६</span>
+          <span class="pill pill-orange">शेवटचा बदल: १८ डिसेंबर २०२६</span>
+        </div>
+        <div style="font-size:0.86rem; color: var(--muted); font-weight:600;">
+          पॅकेज आयडी: <code>com.kamgarhit.app</code>
+        </div>
+      </div>
+
+      <section class="card">
+        <h2><span class="section-num">१</span> गोपनीयता धोरण — ओळख व उद्देश</h2>
+        <p>
+          <strong>कामगारहित (Kamgarhit)</strong> अँड्रॉइड ॲपमध्ये आपले स्वागत आहे. महाराष्ट्रातील कामगार आणि मालक / मिस्त्री / कंत्राटदार यांना कामाच्या संधी, कौशल्य शोध, कामाच्या जाहिराती आणि टीम समन्वयासाठी एकत्र जोडण्याकरिता हे अँड्रॉइड ॲप (<code>com.kamgarhit.app</code>) तयार केले आहे.
+        </p>
+        <p>
+          या गोपनीयता धोरणामध्ये (Privacy Policy) आम्ही कोणती माहिती गोळा करतो, तिचा वापर कसा करतो, ती कशी सुरक्षित ठेवली जाते आणि आपण आपली माहिती कशी बदलू किंवा हटवू शकता याची सविस्तर माहिती दिली आहे. कामगारहित ॲप वापरून आपण या अटींशी सहमत होता.
+        </p>
+        <div class="highlight-box">
+          <strong>गोपनीयतेची हमी:</strong> कामगारहित आपली वैयक्तिक माहिती कोणत्याही त्रयस्थ कंपनीला <strong>विकत नाही</strong> आणि ॲपमध्ये कोणतीही थर्ड-पार्टी जाहिरात (Ads) दाखवत नाही. आपण संपर्क विनंती स्वीकारल्याशिवाय आपला मोबाईल नंबर इतर सदस्यांना दिसत नाही.
+        </div>
+      </section>
+
+      <section class="card">
+        <h2><span class="section-num">२</span> आम्ही गोळा करत असलेली माहिती</h2>
+        <ul>
+          <li><strong>खाते व लॉगिन माहिती:</strong> ईमेल पत्ता, नाव, युनिक यूजर आयडी (<code>uid</code>), Google Sign-In द्वारे लॉगिन केल्यास Google प्रोफाईल फोटो URL, तसेच मोबाईल OTP पडताळणीसाठी आवश्यक सुरक्षा माहिती.</li>
+          <li><strong>प्रोफाईल व कामाचा तपशील:</strong> पूर्ण नाव किंवा संस्थेचे / कंत्राटदार फर्मचे नाव, १० अंकी मोबाईल नंबर, कामगार आयडी, भूमिका (कामगार किंवा मालक/कंत्राटदार), कामाचा प्रकार, अनुभव (वर्षांमध्ये), जिल्हा, तालुका/शहर, परिसर/गाव पत्ता, नकाशावरील स्थान (अक्षांश व रेखांश - ऐच्छिक), तसेच संस्थेचा GST क्रमांक, अपेक्षित मजुरी, कामाच्या सूचना आणि आपण निवडलेला प्रोफाईल फोटो किंवा लोगो.</li>
+          <li><strong>पोस्ट, अर्ज, संपर्क विनंत्या व चॅट:</strong> आपण प्रसिद्ध केलेल्या कामाच्या पोस्ट, नोकरी/कामाचे अर्ज, पाठवलेल्या व आलेल्या संपर्क विनंत्या, विनंती स्वीकारल्यानंतरचे चॅट संदेश आणि "माझी टीम" यादीतील संपर्क तपशील.</li>
+          <li><strong>सदस्यत्व व पेमेंट नोंदी:</strong> वार्षिक नोंदणी व नूतनीकरण शुल्क नोंदी (कामगार ₹५०/वर्ष, मालक/कंत्राटदार ₹१००/वर्ष), व्यवहार क्रमांक (Transaction ID), रक्कम, पेमेंट पद्धत (<code>UPI</code>, <code>QR</code> किंवा <code>CARD</code>) आणि वैधता दिनांक. आम्ही डेबिट/क्रेडिट कार्ड नंबर किंवा CVV सर्व्हरवर साठवत नाही.</li>
+          <li><strong>लोकेशन व तांत्रिक माहिती:</strong> नकाशावरून ठिकाण निवडताना किंवा जवळपासचे कामगार/काम शोधताना आपल्या परवानगीने स्थान (Location) तपासले जाते. ॲप सुरक्षित व सुरळीत ठेवण्यासाठी Firebase Analytics आणि Google Play Integrity चा मर्यादित तांत्रिक वापर केला जातो.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2><span class="section-num">३</span> अँड्रॉइड परवानग्या (Permissions)</h2>
+        <ul>
+          <li><code>INTERNET</code> व <code>ACCESS_NETWORK_STATE</code>: खाते लॉगिन, क्लाउड डेटा सिंक आणि नकाशा सेवा वापरण्यासाठी आवश्यक.</li>
+          <li><code>ACCESS_FINE_LOCATION</code> व <code>ACCESS_COARSE_LOCATION</code> (ऐच्छिक): आपण नकाशावर सध्याचे ठिकाण निवडल्यास किंवा अंतर तपासल्यास वापरले जाते. ॲप बंद असताना (Background मध्ये) लोकेशन ट्रॅक केले जात नाही. आपण स्वतः पत्ता व जिल्हा टाइप करूनही वापरू शकता.</li>
+          <li><strong>Android Photo Picker:</strong> गॅलरीतून केवळ आपण निवडलेला एकच प्रोफाईल फोटो किंवा लोगो वापरण्यासाठी (सर्व फाईल्सची परवानगी न घेता).</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2><span class="section-num">४</span> माहितीचा वापर आणि गोपनीयता नियंत्रण</h2>
+        <ul>
+          <li><strong>खाजगी व सार्वजनिक माहिती वेगळी:</strong> आपला ईमेल पत्ता, पेमेंट नोंदी आणि न स्वीकारलेला मोबाईल नंबर खाजगी (<code>users_private</code>) ठेवला जातो. सार्वजनिक शोध यादीत (<code>directory_public</code>) केवळ कामाशी संबंधित आवश्यक माहिती दिसते.</li>
+          <li><strong>मोबाईल नंबर संरक्षण:</strong> समोरील सदस्याने संपर्क विनंती स्वीकारल्यावरच (<code>ACCEPTED</code>) मोबाईल नंबर व इन-ॲप चॅट सुरू होते.</li>
+          <li><strong>तृतीय-पक्ष सेवा:</strong> ॲप चालवण्यासाठी आम्ही Google Firebase (Authentication, Cloud Firestore - <code>asia-south1</code>, Analytics), Google Sign-In / Play Integrity आणि Google Maps यांचा सुरक्षित वापर करतो.</li>
+          <li><strong>सुरक्षा:</strong> सर्व डेटा HTTPS द्वारे एन्क्रिप्टेड मार्गाने पाठवला जातो आणि <code>allowBackup="false"</code> ठेवलेले आहे.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2><span class="section-num">५</span> आपले हक्क व खाते हटवणे (Account Deletion)</h2>
+        <ul>
+          <li>आपण ॲपमधील <em>माझे प्रोफाईल &rarr; प्रोफाईल संपादन</em> मधून माहिती कधीही बदलू शकता, <em>नोंदणी पोस्ट हटवा</em> मधून सार्वजनिक यादीतून नाव काढू शकता किंवा आपल्या कामाच्या पोस्ट हटवू शकता.</li>
+          <li>संपूर्ण खाते व डेटा कायमचा हटवण्यासाठी आपल्या नोंदणीकृत ईमेल किंवा मोबाईलवरून <a href="mailto:kamgarhit.1@gmail.com">kamgarhit.1@gmail.com</a> वर ईमेल पाठवा किंवा <a href="tel:+918390454454">8390454454</a> वर संपर्क साधा. पडताळणीनंतर १५ ते ३० दिवसांत डेटा हटवला जाईल.</li>
+          <li><strong>वयोमर्यादा:</strong> कामगारहित हे १८ वर्षे व त्यावरील प्रौढ व्यक्तींसाठी आहे. आम्ही १८ वर्षांखालील मुलांची माहिती जाणूनबुजून गोळा करत नाही.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2><span class="section-num">६</span> संपर्क माहिती (Contact Information)</h2>
+        <p>गोपनीयता धोरणाबाबत शंका, तक्रार किंवा खाते हटवण्याच्या विनंतीसाठी खालील पत्त्यावर संपर्क साधा:</p>
+        <div class="contact-grid">
+          <div class="contact-item">
+            <div class="contact-label">ईमेल पत्ता</div>
+            <div class="contact-val"><a href="mailto:kamgarhit.1@gmail.com">kamgarhit.1@gmail.com</a></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-label">फोन नंबर</div>
+            <div class="contact-val"><a href="tel:+918390454454">8390454454</a></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-label">पत्ता</div>
+            <div class="contact-val">At Manoli post Arak TQ Mangrulpir Dist Washim</div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <footer>
+      &copy; 2026 Kamgarhit (कामगारहित) &bull; Contact: <a href="mailto:kamgarhit.1@gmail.com" style="color: var(--blue); text-decoration: none;">kamgarhit.1@gmail.com</a> &bull; Phone: 8390454454
+    </footer>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      var enEl = document.getElementById("content-en");
+      var mrEl = document.getElementById("content-mr");
+      var btnEn = document.getElementById("btn-en");
+      var btnMr = document.getElementById("btn-mr");
+
+      if (lang === "mr") {
+        enEl.classList.add("hidden-lang");
+        mrEl.classList.remove("hidden-lang");
+        btnMr.classList.add("active");
+        btnEn.classList.remove("active");
+      } else {
+        mrEl.classList.add("hidden-lang");
+        enEl.classList.remove("hidden-lang");
+        btnEn.classList.add("active");
+        btnMr.classList.remove("active");
+      }
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+  </script>
+</body>
+</html>
