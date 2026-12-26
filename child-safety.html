@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Child Safety Standards — Kamgarhit (कामगारहित)</title>
+  <meta name="description" content="Official Child Safety Standards, zero-tolerance CSAE/CSAM & child labour policy, reporting process, and point of contact for Kamgarhit (com.kamgarhit.app)." />
+  <meta property="og:title" content="Child Safety Standards — Kamgarhit (कामगारहित)" />
+  <meta property="og:description" content="Kamgarhit's published standards against Child Sexual Abuse and Exploitation (CSAE), CSAM, and Child Labour." />
+  <meta property="og:type" content="website" />
+  <style>
+    :root {
+      --blue: #0D47A1;
+      --blue-mid: #1565C0;
+      --blue-light: #E8F0FE;
+      --green: #1E8E3E;
+      --green-dark: #137333;
+      --green-light: #E6F4EA;
+      --orange: #F57C00;
+      --orange-light: #FFF3E0;
+      --red: #D32F2F;
+      --red-light: #FDECEA;
+      --surface: #F4F6FA;
+      --card: #FFFFFF;
+      --border: #DCE3EE;
+      --text: #1A2233;
+      --muted: #5A6577;
+      --radius: 16px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", "Noto Sans", Arial, sans-serif;
+      background: var(--surface);
+      color: var(--text);
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #0A367A 0%, #0D47A1 55%, #1565C0 100%);
+      color: #FFFFFF;
+      padding: 36px 20px 32px;
+      border-bottom: 4px solid var(--orange);
+    }
+
+    .hero-inner {
+      max-width: 920px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .brand-badge {
+      width: 68px;
+      height: 68px;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1.5px solid rgba(255, 255, 255, 0.28);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+    }
+
+    .brand-title h1 {
+      margin: 0;
+      font-size: 1.7rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    .brand-title p {
+      margin: 4px 0 0;
+      font-size: 0.94rem;
+      color: rgba(255, 255, 255, 0.88);
+    }
+
+    .lang-switcher {
+      display: inline-flex;
+      background: rgba(255, 255, 255, 0.15);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-radius: 999px;
+      padding: 4px;
+      gap: 4px;
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: #FFFFFF;
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .lang-btn.active {
+      background: #FFFFFF;
+      color: var(--blue);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 24px auto 48px;
+      padding: 0 16px;
+    }
+
+    .meta-bar {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 20px;
+      margin-bottom: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 24px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .meta-pills { display: flex; flex-wrap: wrap; gap: 8px; }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+
+    .pill-blue { background: var(--blue-light); color: var(--blue); }
+    .pill-red { background: var(--red-light); color: var(--red); }
+    .pill-orange { background: var(--orange-light); color: #B45309; }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 16px;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--blue);
+      background: var(--blue-light);
+      padding: 7px 14px;
+      border-radius: 10px;
+    }
+
+    .back-link:hover { background: #D2E3FC; }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      margin-bottom: 18px;
+      box-shadow: 0 2px 10px rgba(26, 34, 51, 0.03);
+    }
+
+    .card h2 {
+      margin: 0 0 12px;
+      font-size: 1.24rem;
+      font-weight: 800;
+      color: var(--blue);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--blue-light);
+      color: var(--blue);
+      font-size: 0.9rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    p { margin: 0 0 12px; }
+    ul { margin: 0 0 12px; padding-left: 20px; }
+    li { margin-bottom: 7px; }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 1px 6px;
+      border-radius: 6px;
+      color: #0F172A;
+    }
+
+    .danger-box {
+      background: var(--red-light);
+      border: 1px solid #F5C2C0;
+      border-left: 4px solid var(--red);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 14px 0;
+      color: #6B1414;
+    }
+
+    .info-box {
+      background: var(--blue-light);
+      border: 1px solid #C5D9FA;
+      border-left: 4px solid var(--blue);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 14px 0;
+      color: #102A5C;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .contact-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+
+    .contact-label {
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .contact-val {
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--text);
+      word-break: break-word;
+    }
+
+    .contact-val a { color: var(--blue); text-decoration: none; }
+    .contact-val a:hover { text-decoration: underline; }
+    .hidden-lang { display: none; }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.86rem;
+      margin-top: 28px;
+      padding: 16px 8px;
+    }
+
+    @media (max-width: 600px) {
+      .hero { padding: 26px 16px 24px; }
+      .brand-title h1 { font-size: 1.4rem; }
+      .card { padding: 18px 16px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="brand-row">
+        <div class="brand-badge" aria-hidden="true">
+          <svg width="46" height="46" viewBox="0 0 108 108" xmlns="http://www.w3.org/2000/svg">
+            <path fill="#FFC107" d="M36,48 C36,34 44,26 54,26 C64,26 72,34 72,48 Z" />
+            <path fill="#FFA000" d="M32,48 L76,48 C77,51 74,52 70,52 L38,52 C34,52 31,51 32,48 Z" />
+            <path fill="#FFE082" d="M51,27 L57,27 L56,47 L52,47 Z" />
+            <path fill="#F57C00" d="M24,56 C24,47 29,42 36,42 L36,56 Z" />
+            <path fill="#42A5F5" d="M84,56 C84,47 79,42 72,42 L72,56 Z" />
+            <path fill="#FFFFFF" d="M28,76 C28,64 40,58 54,58 C68,58 80,64 80,76 L72,76 C72,68 64,64 54,64 C44,64 36,68 36,76 Z" />
+            <path fill="#2E7D32" d="M34,79 L74,79 C76,79 76,84 74,84 L34,84 C32,84 32,79 34,79 Z" />
+          </svg>
+        </div>
+        <div class="brand-title">
+          <h1>Kamgarhit (कामगारहित) — Child Safety Standards</h1>
+          <p>Zero-Tolerance Policy Against CSAE, CSAM &amp; Child Labour (<code>com.kamgarhit.app</code>)</p>
+        </div>
+      </div>
+
+      <div class="lang-switcher" role="group" aria-label="Language selector">
+        <button type="button" class="lang-btn active" id="btn-en" onclick="setLang('en')">English</button>
+        <button type="button" class="lang-btn" id="btn-mr" onclick="setLang('mr')">मराठी</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <a class="back-link" href="./index.html">&larr; Back to Full Privacy Policy / गोपनीयता धोरण</a>
+
+    <!-- ==================== ENGLISH VERSION ==================== -->
+    <div id="content-en">
+      <div class="meta-bar">
+        <div class="meta-pills">
+          <span class="pill pill-blue">App: Kamgarhit (कामगारहित)</span>
+          <span class="pill pill-red">Strict 18+ Adults Only</span>
+          <span class="pill pill-orange">Last Updated: December 26, 2026</span>
+        </div>
+        <div style="font-size:0.86rem; color: var(--muted); font-weight:600;">
+          Package ID: <code>com.kamgarhit.app</code>
+        </div>
+      </div>
+
+      <section class="card">
+        <h2><span class="section-num">1</span> Zero-Tolerance Commitment</h2>
+        <div class="danger-box">
+          <strong>Zero Tolerance for CSAE, CSAM &amp; Child Labour:</strong> <strong>Kamgarhit (कामगारहित)</strong> strictly prohibits any form of <strong>Child Sexual Abuse and Exploitation (CSAE)</strong>, <strong>Child Sexual Abuse Material (CSAM)</strong>, grooming, harassment, trafficking, or <strong>child labour</strong> on our platform.
+        </div>
+        <p>
+          These published Child Safety Standards apply to every user, profile, uploaded photo/logo, job or availability posting, contact request, team entry, and in-app chat message within the Kamgarhit Android application (<code>com.kamgarhit.app</code>).
+        </p>
+      </section>
+
+      <section class="card">
+        <h2><span class="section-num">2</span> Strict 18+ Age Restriction &amp; Prohibited Content</h2>
+        <ul>
+          <li><strong>Adults Only (18+):</strong> Kamgarhit is designed exclusively for working-age adults (<strong>18 years and older</strong>). Individuals under 18 are strictly prohibited from creating accounts, posting work, or using the app. We do not knowingly collect personal information from minors.</li>
+          <li><strong>No CSAE or CSAM:</strong> Creating, uploading, requesting, sharing, linking to, or discussing any sexually explicit, abusive, or exploitative content involving minors is strictly forbidden across profiles, photos, job posts, and private chats.</li>
+          <li><strong>No Child Labour or Exploitation:</strong> Recruiting, hiring, soliciting, advertising, or posting work opportunities involving children or minors is strictly prohibited in compliance with India's <em>Child and Adolescent Labour (Prohibition and Regulation) Act, 1986</em>.</li>
+          <li><strong>No Unsafe Solicitation:</strong> Using the platform to endanger, coerce, deceive, traffic, or contact minors is strictly forbidden.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2><span class="section-num">3</span> Reporting Mechanism &amp; In-App Safety Controls</h2>
+        <p>
+          If you encounter any suspected CSAE, CSAM, underage account, child labour posting, or suspicious behavior on Kamgarhit, please report it immediately:
+        </p>
+        <ul>
+          <li><strong>Email Report (Urgent Priority):</strong> <a href="mailto:kamgarhit.1@gmail.com?subject=Child%20Safety%20Report%20%E2%80%94%20Kamgarhit">kamgarhit.1@gmail.com</a> with the subject <em>"Child Safety Report — Kamgarhit"</em> (include the member's name, Kamgar ID, post title, or screenshot details if safely available).</li>
+          <li><strong>Helpline / Phone Report:</strong> <a href="tel:+918390454454">+91 8390454454</a></li>
+          <li><strong>In-App Privacy Controls:</strong> Users can immediately reject unwanted contact requests (keeping mobile phone numbers hidden), remove members from <em>My Team</em>, delete their own posts or public listing, and permanently delete their entire account in one click inside <em>My Profile &rarr; Delete Account Permanently</em>.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2><span class="section-num">4</span> Enforcement, Response &amp; Legal Compliance</h2>
+        <ul>
+          <li><strong>Urgent Review Within 24 Hours:</strong> Every child safety report is treated as highest priority and reviewed urgently within <strong>24 hours</strong>.</li>
+          <li><strong>Immediate Removal &amp; Permanent Ban:</strong> Any content, listing, post, or account found violating these standards — including any confirmed underage user account — is immediately removed and permanently terminated, and associated personal data is deleted or preserved solely as required for lawful investigation.</li>
+          <li><strong>Reporting to Authorities:</strong> We comply fully with applicable Indian child safety laws, including the <em>Protection of Children from Sexual Offences (POCSO) Act, 2012</em>, the <em>Information Technology Act, 2000</em>, and the <em>Child and Adolescent Labour (Prohibition and Regulation) Act, 1986</em>. Confirmed CSAM/CSAE incidents are promptly reported to appropriate authorities, including India's National Cyber Crime Reporting Portal (<a href="https://cybercrime.gov.in" target="_blank" rel="noopener noreferrer">cybercrime.gov.in</a>), NCPCR, local law enforcement, and the National Center for Missing &amp; Exploited Children (NCMEC) where applicable.</li>
+        </ul>
+        <div class="info-box">
+          <strong>Important:</strong> If a child is in immediate danger, please contact local emergency services immediately (India Emergency Helpline: <strong>112</strong> | Childline India: <strong>1098</strong>).
+        </div>
+      </section>
+
+      <section class="card">
+        <h2><span class="section-num">5</span> Designated Child Safety Point of Contact</h2>
+        <p>For child safety notices, regulatory inquiries, law-enforcement requests, or urgent reports, contact our designated Child Safety Point of Contact:</p>
+        <div class="contact-grid">
+          <div class="contact-item">
+            <div class="contact-label">Child Safety Email</div>
+            <div class="contact-val"><a href="mailto:kamgarhit.1@gmail.com">kamgarhit.1@gmail.com</a></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-label">Phone / Helpline</div>
+            <div class="contact-val"><a href="tel:+918390454454">+91 8390454454</a></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-label">Registered Address</div>
+            <div class="contact-val">At Manoli post Arak TQ Mangrulpir Dist Washim</div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==================== MARATHI VERSION ==================== -->
+    <div id="content-mr" class="hidden-lang" lang="mr">
+      <div class="meta-bar">
+        <div class="meta-pills">
+          <span class="pill pill-blue">ॲप: कामगारहित (Kamgarhit)</span>
+          <span class="pill pill-red">केवळ १८+ प्रौढांसाठी</span>
+          <span class="pill pill-orange">शेवटचा बदल: २६ डिसेंबर २०२६</span>
+        </div>
+        <div style="font-size:0.86rem; color: var(--muted); font-weight:600;">
+          पॅकेज आयडी: <code>com.kamgarhit.app</code>
+        </div>
+      </div>
+
+      <section class="card">
+        <h2><span class="section-num">१</span> शून्य-सहनशीलता वचनबद्धता (Zero Tolerance)</h2>
+        <div class="danger-box">
+          <strong>CSAE, CSAM आणि बालकामगारीविरुद्ध शून्य सहनशीलता:</strong> <strong>कामगारहित (Kamgarhit)</strong> अँड्रॉइड अ‍ॅपवर कोणत्याही प्रकारचे बाल लैंगिक शोषण व गैरवर्तन (<strong>CSAE</strong>), बाल लैंगिक अत्याचाराची सामग्री (<strong>CSAM</strong>), किंवा <strong>बालकामगारी</strong> करण्यास व प्रोत्साहन देण्यास सक्त मनाई आहे.
+        </div>
+        <p>हे बाल सुरक्षा मानक कामगारहित अ‍ॅपमधील (<code>com.kamgarhit.app</code>) प्रत्येक वापरकर्ता, प्रोफाईल, फोटो/लोगो, कामाची पोस्ट, संपर्क विनंती, टीम नोंद आणि चॅट संदेशांना लागू आहे.</p>
+      </section>
+
+      <section class="card">
+        <h2><span class="section-num">२</span> १८+ वयोमर्यादा व प्रतिबंधित वर्तन</h2>
+        <ul>
+          <li><strong>केवळ १८ वर्षे व त्यावरील प्रौढ व्यक्तींसाठी:</strong> १८ वर्षांखालील अल्पवयीन व्यक्तींना खाते उघडण्यास, काम पोस्ट करण्यास किंवा अ‍ॅप वापरण्यास परवानगी नाही. आम्ही अल्पवयीन मुलांची वैयक्तिक माहिती जाणूनबुजून गोळा करत नाही.</li>
+          <li><strong>CSAE व CSAM वर पूर्ण बंदी:</strong> अल्पवयीन व्यक्तींशी संबंधित कोणतीही अश्लील, अपमानास्पद किंवा शोषणकारी सामग्री तयार करणे, अपलोड करणे किंवा चॅटद्वारे पाठवणे पूर्णपणे प्रतिबंधित आहे.</li>
+          <li><strong>बालकामगारीवर सक्त बंदी:</strong> <em>बाल आणि किशोरवयीन कामगार (प्रतिबंध व नियमन) अधिनियम, १९८६</em> नुसार अल्पवयीन मुलांना कामावर ठेवण्यासाठी कोणत्याही पोस्ट किंवा संपर्क विनंतीस मनाई आहे.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2><span class="section-num">३</span> तक्रार नोंदवण्याची पद्धत व सुरक्षा साधने</h2>
+        <ul>
+          <li><strong>तातडीचा ईमेल:</strong> <a href="mailto:kamgarhit.1@gmail.com?subject=Child%20Safety%20Report%20%E2%80%94%20Kamgarhit">kamgarhit.1@gmail.com</a> वर <em>"Child Safety Report — Kamgarhit"</em> या विषयासह तक्रार पाठवा.</li>
+          <li><strong>फोन / हेल्पलाइन:</strong> <a href="tel:+918390454454">+91 8390454454</a></li>
+          <li><strong>अ‍ॅपमधील सुरक्षा नियंत्रण:</strong> अवांछित संपर्क विनंत्या नाकारा (मोबाईल नंबर गुप्त राहतो), टीममधून सदस्य काढा, पोस्ट हटवा किंवा <em>माझे प्रोफाईल &rarr; खाते कायमचे हटवा</em> वापरून आपले खाते तात्काळ हटवा.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2><span class="section-num">४</span> तात्काळ कारवाई व कायदेशीर पालन</h2>
+        <ul>
+          <li><strong>२४ तासांत तपासणी:</strong> बाल सुरक्षेसंबंधित प्रत्येक तक्रारीची <strong>२४ तासांच्या आत</strong> प्राधान्याने तपासणी केली जाते.</li>
+          <li><strong>खाते कायमचे बंद:</strong> नियमांचे उल्लंघन करणारा कोणताही मजकूर किंवा अल्पवयीन खाते तात्काळ काढून टाकून कायमचे बंद केले जाते.</li>
+          <li><strong>कायदेशीर अहवाल:</strong> <em>POCSO Act 2012</em>, <em>IT Act 2000</em> आणि बालकामगारी कायद्याचे पूर्ण पालन करून, गंभीर प्रकरणे <a href="https://cybercrime.gov.in" target="_blank" rel="noopener noreferrer">cybercrime.gov.in</a>, NCPCR, स्थानिक पोलीस व आवश्यकतेनुसार NCMEC ला कळवली जातात.</li>
+        </ul>
+        <div class="info-box">
+          <strong>तातडीच्या मदतीसाठी:</strong> कोणतेही मूल धोक्यात असल्यास तात्काळ आपत्कालीन क्रमांक <strong>112</strong> किंवा चाइल्डलाइन इंडिया <strong>1098</strong> वर संपर्क साधा.
+        </div>
+      </section>
+
+      <section class="card">
+        <h2><span class="section-num">५</span> बाल सुरक्षा संपर्क अधिकारी (Child Safety Contact)</h2>
+        <div class="contact-grid">
+          <div class="contact-item">
+            <div class="contact-label">ईमेल पत्ता</div>
+            <div class="contact-val"><a href="mailto:kamgarhit.1@gmail.com">kamgarhit.1@gmail.com</a></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-label">फोन नंबर</div>
+            <div class="contact-val"><a href="tel:+918390454454">+91 8390454454</a></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-label">पत्ता</div>
+            <div class="contact-val">At Manoli post Arak TQ Mangrulpir Dist Washim</div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <footer>
+      &copy; 2026 Kamgarhit (कामगारहित) &bull; <a href="./index.html" style="color: var(--blue); text-decoration: none;">Privacy Policy</a> &bull; Contact: <a href="mailto:kamgarhit.1@gmail.com" style="color: var(--blue); text-decoration: none;">kamgarhit.1@gmail.com</a> &bull; Phone: 8390454454
+    </footer>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      var enEl = document.getElementById("content-en");
+      var mrEl = document.getElementById("content-mr");
+      var btnEn = document.getElementById("btn-en");
+      var btnMr = document.getElementById("btn-mr");
+      if (lang === "mr") {
+        enEl.classList.add("hidden-lang");
+        mrEl.classList.remove("hidden-lang");
+        btnMr.classList.add("active");
+        btnEn.classList.remove("active");
+      } else {
+        mrEl.classList.add("hidden-lang");
+        enEl.classList.remove("hidden-lang");
+        btnEn.classList.add("active");
+        btnMr.classList.remove("active");
+      }
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+  </script>
+</body>
+</html>
